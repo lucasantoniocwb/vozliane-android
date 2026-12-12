@@ -1,2 +1,4 @@
 app/src/main/assets/** -text
 app/src/main/cpp/mbrola/** -text
+gradlew text eol=lf
+*.bat text eol=crlf
