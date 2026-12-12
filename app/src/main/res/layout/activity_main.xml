@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (C) 2026 Lucas Antonio Ferreira de Oliveira
+     SPDX-License-Identifier: AGPL-3.0-or-later -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:id="@+id/coluna"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/title"
+            android:textSize="22sp"
+            android:accessibilityHeading="true" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/intro"
+            android:paddingBottom="8dp" />
+
+        <TextView
+            android:id="@+id/aviso"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/aviso_sem_suporte"
+            android:visibility="gone"
+            android:paddingBottom="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:labelFor="@+id/sb_speed"
+            android:text="@string/lbl_speed"
+            android:textSize="18sp"
+            android:paddingTop="8dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <Button
+                android:id="@+id/menos_speed"
+                android:layout_width="64dp"
+                android:layout_height="56dp"
+                android:text="-"
+                android:contentDescription="@string/diminuir" />
+            <SeekBar
+                android:id="@+id/sb_speed"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="56dp"
+                android:max="20" />
+            <Button
+                android:id="@+id/mais_speed"
+                android:layout_width="64dp"
+                android:layout_height="56dp"
+                android:text="+"
+                android:contentDescription="@string/aumentar" />
+        </LinearLayout>
+
+        <CheckBox
+            android:id="@+id/cb_forca_velocidade"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="56dp"
+            android:text="@string/forca_velocidade" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:labelFor="@+id/sb_pitch"
+            android:text="@string/lbl_pitch"
+            android:textSize="18sp"
+            android:paddingTop="8dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <Button
+                android:id="@+id/menos_pitch"
+                android:layout_width="64dp"
+                android:layout_height="56dp"
+                android:text="-"
+                android:contentDescription="@string/diminuir" />
+            <SeekBar
+                android:id="@+id/sb_pitch"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="56dp"
+                android:max="20" />
+            <Button
+                android:id="@+id/mais_pitch"
+                android:layout_width="64dp"
+                android:layout_height="56dp"
+                android:text="+"
+                android:contentDescription="@string/aumentar" />
+        </LinearLayout>
+
+        <CheckBox
+            android:id="@+id/cb_forca_tom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="56dp"
+            android:text="@string/forca_tom" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:labelFor="@+id/sb_volume"
+            android:text="@string/lbl_volume"
+            android:textSize="18sp"
+            android:paddingTop="8dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <Button
+                android:id="@+id/menos_volume"
+                android:layout_width="64dp"
+                android:layout_height="56dp"
+                android:text="-"
+                android:contentDescription="@string/diminuir" />
+            <SeekBar
+                android:id="@+id/sb_volume"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="56dp"
+                android:max="20" />
+            <Button
+                android:id="@+id/mais_volume"
+                android:layout_width="64dp"
+                android:layout_height="56dp"
+                android:text="+"
+                android:contentDescription="@string/aumentar" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/ouvir"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:layout_marginTop="8dp"
+            android:text="@string/ouvir" />
+
+        <Button
+            android:id="@+id/restaurar"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:layout_marginTop="8dp"
+            android:text="@string/restaurar" />
+
+        <Button
+            android:id="@+id/sistema"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:layout_marginTop="8dp"
+            android:text="@string/btn_system" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/cred_titulo"
+            android:textSize="18sp"
+            android:accessibilityHeading="true"
+            android:paddingTop="24dp" />
+
+        <TextView
+            android:id="@+id/info"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingTop="8dp"
+            android:autoLink="web"
+            android:text="@string/info" />
+
+        <Button
+            android:id="@+id/licencas"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:layout_marginTop="8dp"
+            android:text="@string/licencas" />
+
+        <TextView
+            android:id="@+id/animais"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingTop="24dp"
+            android:text="@string/animais" />
+
+    </LinearLayout>
+</ScrollView>

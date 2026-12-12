@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (C) 2026 Lucas Antonio Ferreira de Oliveira
+     SPDX-License-Identifier: AGPL-3.0-or-later -->
+<resources>
+    <string name="app_name">Voz Liane</string>
+    <string name="title">Voz Liane</string>
+    <string name="intro">Para usar a voz, escolha Voz Liane como mecanismo preferido nas configurações de voz do Android. Aqui você ajusta a velocidade, o tom e o volume.</string>
+
+    <string name="lbl_speed">Velocidade</string>
+    <string name="lbl_pitch">Tom</string>
+    <string name="lbl_volume">Volume</string>
+
+    <string name="forca_velocidade">Forçar a velocidade escolhida aqui</string>
+    <string name="forca_tom">Forçar o tom escolhido aqui</string>
+
+    <string name="diminuir">Diminuir</string>
+    <string name="aumentar">Aumentar</string>
+    <string name="ouvir">Ouvir a voz</string>
+    <string name="restaurar">Restaurar padrão</string>
+    <string name="restaurado">Restaurado</string>
+
+    <string name="neutro">neutro</string>
+    <string name="acima">%1$d acima</string>
+    <string name="abaixo">%1$d abaixo</string>
+
+    <string name="btn_system">Abrir configurações de voz do sistema</string>
+    <string name="erro_config">Não foi possível abrir as configurações de voz do sistema.</string>
+
+    <string name="aviso_sem_suporte">A parte interna da voz não carregou neste aparelho.</string>
+    <string name="exemplo">Esta é a voz Liane.</string>
+
+    <string name="cred_titulo">Créditos</string>
+    <string name="info">O Voz Liane é um mecanismo de voz para Android que fala com a voz Liane, a voz br4 do projeto MBROLA.\n\nEste é um projeto independente, sem vínculo com o Serpro, o NCE/UFRJ ou o projeto MBROLA.\n\nA voz br4 foi criada por iniciativa do Serpro (Serviço Federal de Processamento de Dados), com gravações de Liane Paixão Borges e consultoria técnica de José Antonio Borges. A base de difones br4 pertence à Faculdade Politécnica de Mons, na Bélgica, e a base de difones original, ao Serpro. A br4 não é software livre e não está sob a licença deste aplicativo: só pode ser usada com o programa MBROLA, e só pode ser distribuída sem cobrança e acompanhada do seu aviso de licença, que vem neste aplicativo. Por isso o Voz Liane é gratuito.\n\nO tradutor de português foi portado do LianeTTS, do Serpro, de José Antonio Borges e Antonio Anibal Teles (NCE/UFRJ), distribuído sob a GNU Lesser General Public License. Ele descende do tradutor fonético criado em 1987 por Alexandre Plastino de Carvalho, Sylvia de Oliveira e Cruz e Verônica Lourenço de Herval Costa, adaptado para o Dosvox. O dicionário de exceções vem do Dosvox (NCE/UFRJ), software livre distribuído segundo a licença GPL.\n\nOs nomes de emojis e símbolos vêm do NVDA, de NV Access e colaboradores, sob a GNU General Public License, versão 2 ou posterior, e do Unicode CLDR, sob a Licença Unicode, versão 3.\n\nO sintetizador MBROLA foi criado por Thierry Dutoit e Vincent Pagel, no laboratório TCTS da Faculdade Politécnica de Mons, e é software livre, sob a GNU Affero General Public License, versão 3 ou posterior.\n\nCopyright (C) 2026 Lucas Antonio Ferreira de Oliveira. O Voz Liane é software livre, sob a GNU Affero General Public License, versão 3 ou posterior, sem nenhuma garantia. Os textos completos das licenças estão no botão Licenças. Código-fonte: https://github.com/lucasantoniocwb/vozliane-android</string>
+
+    <string name="licencas">Licenças</string>
+    <string name="licenca_app">Licença do Voz Liane e do MBROLA: GNU Affero General Public License, versão 3</string>
+    <string name="licenca_br4">Licença da voz br4</string>
+    <string name="licenca_terceiros">Demais componentes</string>
+
+    <string name="animais">Se este aplicativo é útil para você, peço que ajude os animais. Não maltrate. Não seja indiferente à dor deles. Dê alimento aos animais abandonados, apoie os abrigos, doe um saco de ração, adote com amor e pratique a guarda responsável. Eles são nossos irmãos.</string>
+</resources>

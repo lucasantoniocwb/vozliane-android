@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (C) 2026 Lucas Antonio Ferreira de Oliveira
+     SPDX-License-Identifier: AGPL-3.0-or-later -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:label="@string/app_name">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:directBootAware="true"
+            android:label="@string/app_name"
+            android:theme="@android:style/Theme.DeviceDefault.Light.DarkActionBar">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".LicencasActivity"
+            android:exported="false"
+            android:theme="@android:style/Theme.DeviceDefault.Light.DarkActionBar" />
+
+        <!-- Confirma ao sistema que os dados de voz estao instalados. Sem isto, a
+             tela de configuracao de voz do Android nao lista os idiomas e alguns
+             aplicativos consideram o mecanismo inutilizavel. -->
+        <activity
+            android:name=".CheckVoiceData"
+            android:exported="true"
+            android:directBootAware="true"
+            android:theme="@android:style/Theme.NoDisplay">
+            <intent-filter>
+                <action android:name="android.speech.tts.engine.CHECK_TTS_DATA" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+
+        <!-- Texto do botao "ouvir um exemplo" das configuracoes do sistema. -->
+        <activity
+            android:name=".GetSampleText"
+            android:exported="true"
+            android:directBootAware="true"
+            android:theme="@android:style/Theme.NoDisplay">
+            <intent-filter>
+                <action android:name="android.speech.tts.engine.GET_SAMPLE_TEXT" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+
+        <!-- directBootAware: o servico passa a existir antes do desbloqueio da
+             tela, depois de reiniciar o aparelho. Os dados de que ele precisa
+             ficam no armazenamento protegido por dispositivo (ver Prefs e
+             MotorLiane), que e' legivel nesse momento. -->
+        <service
+            android:name=".LianeTtsService"
+            android:label="@string/app_name"
+            android:directBootAware="true"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.TTS_SERVICE" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <meta-data
+                android:name="android.speech.tts"
+                android:resource="@xml/tts_engine" />
+        </service>
+    </application>
+</manifest>

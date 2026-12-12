@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (C) 2026 Lucas Antonio Ferreira de Oliveira
+     SPDX-License-Identifier: AGPL-3.0-or-later -->
+<!-- Aponta a tela de ajustes do mecanismo: e' para ela que leva a engrenagem que
+     aparece ao lado da voz, nas configuracoes do Android. -->
+<tts-engine xmlns:android="http://schemas.android.com/apk/res/android"
+    android:settingsActivity="io.github.lucasantoniocwb.vozliane.MainActivity" />
